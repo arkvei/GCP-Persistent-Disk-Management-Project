@@ -281,3 +281,4 @@ This project demonstrates hands-on experience with GCP infrastructure management
 **Lab Completed**: February 2026  
 **Platform**: Google Cloud Platform  
 **Lab ID**: GSP004 - Creating a Persistent Disk
+Minor documentation improvement
